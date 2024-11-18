@@ -1,0 +1,1 @@
+Сайт в Figma ссылка https://www.figma.com/design/UCJiAcMajbADohCxhHFhIb/Untitled?node-id=1-627&t=hx9bpyvtUdm3sjlz-1
